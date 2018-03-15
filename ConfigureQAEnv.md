@@ -17,13 +17,13 @@ L2*****
 DT-*******
 
 ### DESCRIPTION: 
-* Story tag line: 
+#### Story tag line: 
 As an engineer, I want to configure QA environment for SeazMe in ESTools
-* Context: 
+#### Context: 
 In order to accommodate development and QA, there needs to be an adequate environment stood-up in the ESTOOLS network. This effort should include setting up 2 VM's for FE, and 1 VM for ES.
 
 Ideally, we should be able to deploy code from Github to target QA hosts, automatically, using yETE Jenkins.
-* Acceptance Criteria: 
+#### Acceptance Criteria: 
 1. New VMs are created successfully in ESTOOLs for QA hosting of SeazMe app. 
 2. Configure QA VMs for user and service accounts successfully
 3. Onboard toolsvm10, 11, 12 successfully
@@ -34,5 +34,5 @@ Ideally, we should be able to deploy code from Github to target QA hosts, automa
 Sprint 128 Apr-3-2018
 
 ### STORY TYPE: 
-“New feature”
+New feature
 
