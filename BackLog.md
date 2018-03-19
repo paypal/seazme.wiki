@@ -1,1 +1,3 @@
 [Automate Seazme Front-End deploylments to QA (Jenkins)](AutomateFrontEndDeployment)
+
+[Sync application docs from Seazme github.com to Confluence](DocSyncToConfluence)
