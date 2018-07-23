@@ -1,0 +1,32 @@
+**Location**: Nike World Headquarters
+
+**Attendance**: Silona Bonewald, Loren Sanz, Russ Rutledge, Noah Cawley
+
+**Agenda/Notes**
+---
+What is needed from code search?
+* Help with tax problem
+* To find users/partners
+* To find shared (inner source) projects
+
+Define how collaboration happens on SeazMe
+* On-boarding other new people.
+* How are trusted committers chosen/managed.
+
+Prioritize documentation to do.
+* What is SeazMe? Why is it important?
+  * Silona to write a wiki article base on the [AWS press release format](https://medium.com/bluesoft-labs/try-an-internal-press-release-before-starting-new-products-867703682934)
+* How do I set it up?
+  * Loren to document the steps in MD to get data hub set up.
+
+Prioritize feature roadmap ([backlog](https://github.com/paypal/seazme/wiki/BackLog)).
+* Reflected externally.
+
+Talks to submit to the Fall InnerSource summit
+* Open sourcing your inner sourcing.
+
+What models/approaches do we use to show data on the  progression and success of inner source?
+
+How does SeazMe relate to the Bitergia suite (ideal)?
+
+What will happen with open sourcing the deployment scripts?
