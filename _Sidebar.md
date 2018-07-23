@@ -1,5 +1,5 @@
 * [Who are we?](Who are we?)
-* [How We Work Together](How We Work Together)
+* [How We Work Together](https://github.com/paypal/seazme/wiki/How-we-work-together)
 *    [Meeting Notes](Meeting Notes)
 *    [How to become a TC](How to become a TC)
 *    [Release notes](Release notes)
