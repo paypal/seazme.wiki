@@ -30,3 +30,11 @@ What models/approaches do we use to show data on the  progression and success of
 How does SeazMe relate to the Bitergia suite (ideal)?
 
 What will happen with open sourcing the deployment scripts?
+
+Should we keep docs in MD file in the repo or in a wiki?
+  * Pros for MD file:
+    * Can "comment" on a finished file by opening up a pull request against it with your comments/questions.
+    * Anyone can propose changes, whether or not
+  * Cons for MD file:
+    * No sidebar feature that stays on the page no matter where you go in the document.
+  * 
