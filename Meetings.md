@@ -1,1 +1,0 @@
-This page to hold agenda and notes from working meetings on the SeazMe ecosystem.
