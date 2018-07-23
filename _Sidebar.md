@@ -1,6 +1,6 @@
-[Who Are We](Who Are We)
+[Who Are We](Who-Are-We)
 
-[How We Work Together](How We Work Together)
+[How We Work Together](How-We-Work-Together)
 
 [Meeting Notes](Meeting Notes)
 
@@ -8,7 +8,7 @@
 
 [Release notes](Release notes)
 
-[What is the SeazMe Platform](What is the SeazMe Platform)
+[What is the SeazMe Platform](What-is-the-SeazMe-Platform)
 
 [Architecture](Architecture)    
 
