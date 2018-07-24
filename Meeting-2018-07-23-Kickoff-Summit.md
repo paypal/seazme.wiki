@@ -21,7 +21,7 @@ Prioritize documentation to do.
   * Loren to document the steps in MD to get data hub set up.
   * Loren opened PR on [seazme](https://github.com/paypal/seazme/pull/5), [seazme-sources](https://github.com/paypal/seazme-sources/pull/1), and [seazme-hub](https://github.com/paypal/seazme-hub/pull/1).
 
-Prioritize feature roadmap ([backlog](https://github.com/paypal/seazme/wiki/BackLog)).
+Prioritize feature roadmap ([project board](https://github.com/paypal/seazme/projects/1)).
 * Reflected externally.
 
 Talks to submit to the Fall InnerSource summit
