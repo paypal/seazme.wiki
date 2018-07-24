@@ -35,10 +35,15 @@ What models/approaches do we use to show data on the  progression and success of
   * coding hours
   * documentation (reading (via search) / writing (via analytics))
 * We expect that data hub and its analytics will help us to populate such a model.
-* This is a high-end use case.
+  * This is a high-end use case.
 * Here is an example of [an approach](https://github.com/paypal/InnerSourcePatterns/pull/87) to creating a data-driven model.
 * The weights in the model can also be populated by survey data, or better yet build in such feedback mechanisms into your tools and experiences themselves.
 * We want talking conversations to be directed toward documentation.  It's repeatable.
+* Ideas and guidelines for a model around value for inner source:
+  * Could the dreaded lines of code or numbers of pull requests be useful?  There may be a natural check against submitting intentionally bloated number of pull requests and lines of code since you have the embarrassment of trying to give that code to another team to maintain.  Not sure.
+  * Could submitters have a reputation in the system?  Like Uber drivers who get rated after each ride the maintainers (e.g. trusted committers) could give a rating to inner source contributors.  Such a rating could serve as a check against intentionally bloated code or pull requests.
+  * Could maintainers have a similar reputation in the system?
+  * A reputation system could make a lot of sense if you view an inner source program in the role of a market maker, which we've seen play out before.  Many market makers in other fields have a trust and reputation system built in as one of the services that they provide that makes the market a viable place to do business.
 
 How does SeazMe relate to the Bitergia suite (ideal)?
 
