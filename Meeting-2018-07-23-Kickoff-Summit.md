@@ -28,6 +28,16 @@ Talks to submit to the Fall InnerSource summit
 * Open sourcing your inner sourcing.
 
 What models/approaches do we use to show data on the  progression and success of inner source?
+* Create a business model around inner source (w/ profit and loss in dev hours)
+* Other possibilities for the model:
+  * management hours
+  * conversation hours
+  * coding hours
+  * documentation (reading (via search) / writing (via analytics))
+* We expect that data hub and its analytics will help us to populate such a model.
+* This is a high-end use case.
+* Here is an example of [an approach](https://github.com/paypal/InnerSourcePatterns/pull/87) to creating a data-driven model.
+* The weights in the model can also be populated by survey data, or better yet build in such feedback mechanisms into your tools and experiences themselves.
 
 How does SeazMe relate to the Bitergia suite (ideal)?
 
