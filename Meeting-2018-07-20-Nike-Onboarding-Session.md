@@ -1,0 +1,1 @@
+We had a phone call and got an instance of _SeazMe_ running on a laptop.  We started to set up `JIRA` as a data source, but ran out of time.
