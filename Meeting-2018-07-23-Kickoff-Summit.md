@@ -47,8 +47,17 @@ What models/approaches do we use to show data on the progression and success of 
   * Another source of metric is degree of inner sourcing that is happening.  When folks collaborate via inner source do they both report to the same manager, director, senior director, VP, C-level, etc.?  Theoretically collaborating with someone that is further apart in the org hierarchy is more difficult and also more valuable.
 
 How does SeazMe relate to the Bitergia suite (ideal)?
+* Silona doing a blog post about the challenges of measuring developer productivity accurately.
+* There is utility in separating the raw data store (hub) from the _ElasticSearch_ used for views.
+* Numerous points of synergy between the Bitergia and SeazMe suites that can be used together.
+  * Collectors
+  * End user views
+  * Standalone modules (e.g. sorting hat).
 
 What will happen with open sourcing the deployment scripts?
+* Silona to talk to Andy
+* One day it would be nice to have open-source sharable ways for deploying 
+SeazMe (or portions of SeazMe) to Google Cloud, AWS, Azure.  IBM code-a-thon?
 
 ~Should we keep docs in MD file in the repo or in a wiki?~
   * Pros for MD file:
