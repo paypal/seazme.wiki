@@ -38,6 +38,7 @@ What models/approaches do we use to show data on the  progression and success of
 * This is a high-end use case.
 * Here is an example of [an approach](https://github.com/paypal/InnerSourcePatterns/pull/87) to creating a data-driven model.
 * The weights in the model can also be populated by survey data, or better yet build in such feedback mechanisms into your tools and experiences themselves.
+* We want talking conversations to be directed toward documentation.  It's repeatable.
 
 How does SeazMe relate to the Bitergia suite (ideal)?
 
