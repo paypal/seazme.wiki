@@ -27,7 +27,7 @@ Prioritize feature roadmap ([project board](https://github.com/paypal/seazme/pro
 Talks to submit to the Fall InnerSource summit
 * Open sourcing your inner sourcing.
 
-What models/approaches do we use to show data on the  progression and success of inner source?
+What models/approaches do we use to show data on the progression and success of inner source?
 * Create a business model around inner source (w/ profit and loss in dev hours)
 * Other possibilities for the model:
   * management hours
