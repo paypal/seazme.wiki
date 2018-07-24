@@ -10,6 +10,7 @@
 
  - [Architecture](Architecture)     
  - [Getting Started](Getting-Started)
+ - [High End Use Cases](High-End-Use-Cases)
 
 [FAQ](FAQ)
 
