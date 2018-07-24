@@ -1,0 +1,1 @@
+This page to hold explanation on the general use cases for SeazMe.
