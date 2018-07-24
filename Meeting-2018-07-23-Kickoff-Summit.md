@@ -44,6 +44,7 @@ What models/approaches do we use to show data on the progression and success of 
   * Could submitters have a reputation in the system?  Like Uber drivers who get rated after each ride the maintainers (e.g. trusted committers) could give a rating to inner source contributors.  Such a rating could serve as a check against intentionally bloated code or pull requests.
   * Could maintainers have a similar reputation in the system?
   * A reputation system could make a lot of sense if you view an inner source program in the role of a market maker, which we've seen play out before.  Many market makers in other fields have a trust and reputation system built in as one of the services that they provide that makes the market a viable place to do business.
+  * Another source of metric is degree of inner sourcing that is happening.  When folks collaborate via inner source do they both report to the same manager, director, senior director, VP, C-level, etc.?  Theoretically collaborating with someone that is further apart in the org hierarchy is more difficult and also more valuable.
 
 How does SeazMe relate to the Bitergia suite (ideal)?
 
