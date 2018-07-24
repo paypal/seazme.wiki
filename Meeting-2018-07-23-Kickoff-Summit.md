@@ -10,14 +10,16 @@ What is needed from code search?
 * To find shared (inner source) projects
 
 Define how collaboration happens on SeazMe
-* On-boarding other new people.
-* How are trusted committers chosen/managed.
+* On-boarding other new people ([Getting Started](https://github.com/paypal/seazme/wiki/Getting-Started))
+* How are trusted committers chosen/managed ([How to become a TC](https://github.com/paypal/seazme/wiki/How-to-become-a-TC)).
 
 Prioritize documentation to do.
 * What is SeazMe? Why is it important?
   * Silona to write a wiki article base on the [AWS press release format](https://medium.com/bluesoft-labs/try-an-internal-press-release-before-starting-new-products-867703682934)
+  * Outlined [here](What-is-the-SeazMe-Platform).
 * How do I set it up?
   * Loren to document the steps in MD to get data hub set up.
+  * Loren opened PR on [seazme](https://github.com/paypal/seazme/pull/5), [seazme-sources](https://github.com/paypal/seazme-sources/pull/1), and [seazme-hub](https://github.com/paypal/seazme-hub/pull/1).
 
 Prioritize feature roadmap ([backlog](https://github.com/paypal/seazme/wiki/BackLog)).
 * Reflected externally.
@@ -31,10 +33,10 @@ How does SeazMe relate to the Bitergia suite (ideal)?
 
 What will happen with open sourcing the deployment scripts?
 
-Should we keep docs in MD file in the repo or in a wiki?
+~Should we keep docs in MD file in the repo or in a wiki?~
   * Pros for MD file:
     * Can "comment" on a finished file by opening up a pull request against it with your comments/questions.
     * Anyone can propose changes, whether or not
   * Cons for MD file:
     * No sidebar feature that stays on the page no matter where you go in the document.
-  * 
+  * Going with wiki for now.
